@@ -176,7 +176,7 @@ what it is.
   [the memory page](./topics/memory.md#what-is-stored),
   [backfill review report](../reports/2026-10-29-backfill-review.md#rulings),
   [first evaluation](../reports/2026-10-31-first-evaluation.md#summary),
-  [roadmap](../roadmap.md#dorothys-memory)
+  [roadmap](../roadmap.md#done)
   and [the decision](./decisions.md#the-backfill-is-the-users-command-and-its-review-runs-in-capped-batches).
 
 ## A reply stops part way with an error

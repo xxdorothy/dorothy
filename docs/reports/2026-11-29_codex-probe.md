@@ -26,7 +26,7 @@ tags:
 The [delivery report](./2026-11-01-delivery.md#waiting-for-the-user) left
 Step 4, Codex with the user, waiting since 2026-11-01. On 2026-11-29 the
 user signed a temporary Codex home in, and the probe ran. It was the last
-live check of [Dorothy's Memory](../roadmap.md#dorothys-memory), as the
+live check of [Dorothy's Memory](../roadmap.md#done), as the
 user had backlogged Hermes and OpenClaw the same day.
 
 ## Setup

@@ -56,114 +56,6 @@ In order; the first is next. The user retained the monorepository on
 2026-11-29: the proposed split is no longer a gate. See the
 [settlement and handoff](./reports/2026-11-29_monorepository-settlement.md).
 
-### Dorothy's Memory
-
-One memory wherever Dorothy goes: in her chat, in Claude Code and in
-every harness she is generated into, as she is protocol diverse
-([minutes](./reports/2026-10-18-protocol-diversity.md)). Recall over MCP,
-persistent context and progressive disclosure let her remember and
-recollect efficiently and well, and a memory of knowledge joins the
-conversations she remembers. It is judged by compatibility, then access,
-then progressive disclosure, then persistence, and may be reworked
-rather than extended. Findings:
-[objectives](./reports/2026-10-15-objectives.md),
-[open-source replacements](./notes/2026-10-18_open-source-replacements.md).
-The store: [spec](./specs/2026-10-15-memory-store-design.md),
-[plan](./plans/2026-10-15-memory-store.md),
-[report](./reports/2026-10-15-memory-store-implementation.md). Bodies:
-[spec](./specs/2026-10-15-memory-bodies-design.md),
-[delivery plan](./plans/2026-10-15-memory-bodies-delivery.md),
-[recording plan](./plans/2026-10-15-memory-bodies-recording.md),
-[report](./reports/2026-10-15-memory-bodies.md),
-[deferred](./deferred/2026-10-16_memory-bodies-deferred.md); merged in #22
-and #24. The contract:
-[spec](./specs/2026-10-18-memory-contract-design.md),
-[plan](./plans/2026-10-18-memory-contract.md),
-[report](./reports/2026-10-18-memory-contract.md), with its deferred
-findings; merged in #69. The evaluation:
-[spec](./specs/2026-10-18-memory-evaluation-design.md),
-[plan](./plans/2026-10-18-memory-evaluation.md),
-[report](./reports/2026-10-18-memory-evaluation.md), whose deferred
-findings were all addressed; merged in #71 and #72. The roadmap sweep:
-[spec](./specs/2026-10-19-roadmap-sweep-design.md),
-[plan](./plans/2026-10-19-roadmap-sweep.md),
-[report](./reports/2026-10-19-roadmap-sweep.md), including the
-[repository code review](./reports/2026-10-19-code-review.md). Recording:
-[spec](./specs/2026-10-20-recording-design.md),
-[plan](./plans/2026-10-20-recording.md),
-[report](./reports/2026-10-20-recording.md). The engine's first step:
-[spec](./specs/2026-10-31-memory-engine-design.md),
-[plan](./plans/2026-10-31-memory-engine.md),
-[report](./reports/2026-10-31-memory-engine.md).
-
-The contract opened four more pieces, each with its own spec: the
-evaluation, which measures her memory against the field and chooses the
-engine; recording each harness's sessions; the engine; and delivery into
-the harnesses chosen. The evaluation is built as `@dorothy/eval` and has
-run ([first run](./reports/2026-10-31-first-evaluation.md)): the owner
-generates and reviews its questions, then runs her memory beside the
-lexical baseline and full context, with models named in `eval.toml`.
-Recording is built too: her service sweeps the sessions of Claude Code,
-Codex and Hermes, and `dorothy --sweep --backfill` records what they
-already hold, with a durable mark preventing a review apiece until a live
-append. Pi's own sessions join them, recorded by her extension's hook and
-the sweep alike (Dorothy in Pi, above).
-
-The earlier delivery targets are Claude Code, Codex, OpenClaw and
-Hermes Agent. Pi now takes priority in its phase above. Claude Code is
-recorded already; Codex offers hooks and its rollout files, and
-OpenClaw and Hermes a memory plugin each, in a slot that takes one
-provider, as the contract's host profiles record. Recording reads the
-sessions of Claude Code, Codex and Hermes; OpenClaw's waits for its
-install. The delivery spec settles how her persona reaches each
-(generated files, the proxy or both). On 2026-11-29 the user backlogged
-Hermes and OpenClaw: what is built for Hermes stays, and its probe,
-OpenClaw's reader and OpenClaw's delivery wait in Candidates.
-Existing tools, such as rulesync, are researched before anything
-bespoke is built: research on
-[cross-harness](./reports/2026-10-18-protocol-diversity/cross-harness.md)
-tooling names rulesync, Hindsight's adapters and Letta's transcript
-parser.
-
-The sweep closed the two safety pieces before delivery: unconfirmed
-knowledge is fenced and marked throughout recall, with `--verify` for
-the user, and the service clamps its block to each host's budget. It
-also closed the actionable deferred findings and code-review defects,
-then ran the six live probes. The report carries the remaining limits.
-Recording's final fixes close the backfill cost and reread defects; a
-full-scale dry run on copies of the user's sessions (2026-10-21)
-verified them before the user's backfill, then the owner's first run.
-
-- **Status**: Store, Bodies, Contract, Evaluation and Recording Built;
-  the Backfill Recorded and Reviewed; the First Run Done
-  ([record](./reports/2026-10-31-first-evaluation.md)); the Engine's
-  First Step Built and its Paid Runs Done, keeping her engine;
-  Delivery Built for Codex and Probed Live
-  ([record](./reports/2026-11-29_codex-probe.md)); Hermes and OpenClaw
-  Backlogged; the Phase Awaiting its Revising
-- **Required**: Requisites Fulfilled
-- **Rationale**: Wherever she goes, her memory follows with her. The contract
-  gives every harness one service and every engine one interface, and the
-  evaluation now measures her memory on the user's own sessions: 315
-  conversations, 133 questions drafted by the plans' strongest models and
-  pre-screened crosswise by agents. Reviewing the backfill raised her recall at
-  10 from 9.6% to 46.4%, past lexical search on questions across sessions, but
-  her strict accuracy only from 4.0% to 7.3%: she finds the conversation and
-  answers from its notes, not the passage that holds the fact, while lexical
-  search, returning passages, scores 25%. The engine's first step found her
-  knowledge crowding out the passages she found, and delivers them now: evidence
-  for 98 of 125 questions, from 9. Its paid runs, judged again once the judges
-  were told her answers are remembered, took her strict accuracy from 7 to 43 of
-  125, past lexical search's 27, with half her preference answers right and
-  every abstention kept, so her engine stays. Delivery, the last piece, gives
-  her to Codex through `dorothy --codex` and to Hermes through a provider in a
-  profile of her own, both through one hook command
-  ([spec](./specs/2026-11-01-delivery-design.md),
-  [plan](./plans/2026-11-01-delivery.md),
-  [report](./reports/2026-11-01-delivery.md)); Codex's live probe, the last
-  piece, passed on 2026-11-29 ([record](./reports/2026-11-29_codex-probe.md)). A
-  chunk index waits on the questions only lexical search passes.
-
 ### Dorothy's Gateway
 
 An endpoint speaking the Anthropic and OpenAI protocols that adds
@@ -173,27 +65,32 @@ the like, with recall offered to them over MCP, and Claude Code keeps
 working when Anthropic's usage runs out. It enforces the budgets that
 shape her context in one module. It grows from the `gateway` package
 Dorothy's Identity built, which already serves her identity to Claude
-Code; Dorothy's Memory may bring her memory to it first. Notes:
+Code; Dorothy's Memory, now done, already serves her memory over hooks
+and MCP to every harness she is carried into. Notes:
 [budgets and a gateway](./notes/2026-10-07_budgets-gateway.md).
 
 - **Status**: Idea
 - **Required**: Requisites Fulfilled
 - **Rationale**: Clients already supply the tools and the loop; Dorothy
-  supplies the persona, the memory and the choice of model. It carries
-  Model Providers' fallback to Claude Code, so it goes ahead of
-  maintenance, resilience coming before learning.
+  supplies the persona, the memory and the choice of model. It is the
+  most direct form of her objective, the coherence the diverse models
+  inferring her maintain
+  ([decision](./wiki/decisions.md#dorothy-is-the-coherence-her-models-maintain)):
+  any model behind any client is her, with her memory, and no one vendor
+  is depended on. It carries Model Providers' fallback to Claude Code, so
+  it goes ahead of maintenance, resilience coming before learning.
 
 ### Cyclical Maintenance (4a)
 
 Dorothy revises, merges and prunes the tag vocabulary and deep-tags
 conversations from their notes, in background passes that can be undone.
 Its undo and log are to be revisited against memory history, and what it
-maintains against Dorothy's Memory, whose engine is to consolidate
+maintains against her memory's engine, which is to consolidate
 knowledge. The design agreed so far is in
 [agent memory](./memory/maintenance-design-agreed.md).
 
 - **Status**: Design Agreed, Pending Specification
-- **Required**: Dorothy's Memory
+- **Required**: Requisites Fulfilled
 - **Rationale**: A vocabulary without upkeep drifts. Memory history, now
   done, recovers from a wrong pass, and it is to be built inside the
   `memory` package.
@@ -206,8 +103,8 @@ the conversations that carry it. Split from 4a.
 - **Status**: Pending Design
 - **Required**: Cyclical Maintenance
 - **Rationale**: Maintenance keeps the concepts worth an overview. An
-  overview is a layer of progressive disclosure, which Dorothy's Memory
-  may claim.
+  overview is a layer of progressive disclosure, which her memory's
+  delivery may carry.
 
 ### Learning
 
@@ -239,7 +136,7 @@ Dorothy reached away from the terminal, through chat apps and scheduled
 runs, with the same memory.
 
 - **Status**: Idea
-- **Required**: Dorothy's Memory
+- **Required**: Requisites Fulfilled
 - **Rationale**: Second to the catalogue in the user's wishes, and
   wherever she is reached, her memory must follow.
 
@@ -253,8 +150,9 @@ Links between conversations and semantic search beside FTS5.
   the evaluation's first run and the engine's paid runs have happened. The
   questions only lexical search passes, and the ten of its passes she
   misses, are where a hybrid would be judged
-  ([report](./reports/2026-10-31-memory-engine.md#left)). Dorothy's
-  Memory may take it up, as an engine with embeddings would.
+  ([report](./reports/2026-10-31-memory-engine.md#left)). A chunk index,
+  which the Memory phase left waiting on those questions, would be its
+  first piece.
 
 ## Candidates
 
@@ -324,6 +222,29 @@ Found but not scheduled, each with its source.
 - Subagents' transcripts as conversations of their own, and a forked
   session linked to the conversation it forked from (memory bodies
   spec, Later; report).
+- Measures of her coherence. The user's objective names two risks: a
+  pidgin forming between the models that infer her, and her context
+  impoverished by agentic overdose
+  ([decision](./wiki/decisions.md#dorothy-is-the-coherence-her-models-maintain)).
+  Neither has a measure. The nearest candidate to Ahead: the Gateway
+  lets any model be her, so its spec is to say how her coherence across
+  models is judged, or to place this ahead of it. Source: the user,
+  2026-11-29.
+- Dorothy's persona's follow-ups
+  ([spec](./specs/2026-11-14_persona-design.md),
+  [check](./reports/2026-11-14_persona-check.md)): the pre-prompt
+  distress classifier the user chose; the machinery that records,
+  appraises, decays and routes by her experience; her chat's prompt,
+  which still tells her she has no tools and cannot read files; a
+  process holding several memories on one store, which met "database is
+  locked" in the check's first harness; and the launch guards' unprobed
+  cases, Pi's extra extensions and `--steward` workers
+  ([hosts guide](../packages/cli/src/hosts/AGENTS.md#subagents)).
+  Source: the persona check, 2026-11-14.
+- The Codex live probe's limits
+  ([record](./reports/2026-11-29_codex-probe.md#limits)): her MCP tools
+  offered but not called live, and no backfill of a session older than
+  the first sweep. Source: the Codex probe, 2026-11-29.
 - Hermes Agent and OpenClaw, backlogged by the user on 2026-11-29:
   Hermes's live probe
   ([step 3](./reports/2026-11-01-delivery.md#waiting-for-the-user)),
@@ -420,7 +341,7 @@ Found but not scheduled, each with its source.
   filesystem fixtures are now checked. Multiline and nested Markdown,
   query-bearing paths, catalogue wording and ordering, reference-page
   scope and unresolved source evidence remain unscheduled; none needs
-  to precede Dorothy's Memory's next pieces.
+  to precede the next phase.
 - Dorothy's secrets out of the checkout. `secrets.json` holds her runtime
   credentials, yet sits at the repository root among the build assets,
   which the build configuration restructuring (the user, 2026-11-10)
@@ -549,6 +470,16 @@ In order of completion.
   API-backed cycle, with synthetic profiles, declared fault injection,
   explicit human operator assistance and same-user limits. It is not
   subscription evidence or a general reliability estimate.
+- **Development evidence**:
+  [spec](./specs/2026-11-06_development-evidence.md),
+  [plan](./plans/2026-11-06_development-evidence.md),
+  [report](./reports/2026-11-06_development-evidence.md), with
+  [Pi evidence preservation](./plans/2026-11-06_pi-evidence-preservation.md)
+  and its [report](./reports/2026-11-06_pi-evidence-preservation.md);
+  merged in #134, #136 and #137. Private development captures are
+  catalogued, packaged encrypted and transferred to R2 by scoped helpers,
+  and the Pi integration's archive is kept that way. An independent
+  backup destination remains a high-priority candidate.
 - **Build configuration restructuring**:
   [spec](./specs/2026-11-10_build-configuration.md),
   [plan](./plans/2026-11-11_build-configuration.md),
@@ -565,6 +496,61 @@ In order of completion.
   became a `package.json` array and the `@dorothy/skills` package, agent
   memory moved to `docs/memory`, and `.agents/` and `.claude/` are
   ignored whole.
+
+- **Dorothy's persona**:
+  [spec](./specs/2026-11-14_persona-design.md),
+  [plan](./plans/2026-11-14_persona.md),
+  [check](./reports/2026-11-14_persona-check.md); merged in #147. Her
+  one-sentence identity became a constant core, `soul.md`, with `lore`,
+  `voice` and `judgement` layers opened through a `persona` tool, and
+  every harness's native subagents were turned off. The check across
+  three models passed 24 of 24 final probes; its evidence, in
+  `xxdorothy/eval`, waits on that repository's pull request #3.
+- **Validation through hk**:
+  [report](./reports/2026-11-29_hk-validation.md),
+  [wiki](./wiki/topics/build-configuration.md#hk); merged in #153.
+  Lint, format and the git hooks moved to the shared hk steps and mise
+  templates of `shared-config`, and the pre-commit hook to the staged
+  files alone, taking a commit from about three minutes to a second.
+- **Dorothy's Memory**: findings in the
+  [objectives](./reports/2026-10-15-objectives.md),
+  [protocol diversity minutes](./reports/2026-10-18-protocol-diversity.md)
+  and [open-source replacements](./notes/2026-10-18_open-source-replacements.md).
+  The store: [spec](./specs/2026-10-15-memory-store-design.md),
+  [plan](./plans/2026-10-15-memory-store.md),
+  [report](./reports/2026-10-15-memory-store-implementation.md). Bodies:
+  [spec](./specs/2026-10-15-memory-bodies-design.md),
+  [delivery plan](./plans/2026-10-15-memory-bodies-delivery.md),
+  [recording plan](./plans/2026-10-15-memory-bodies-recording.md),
+  [report](./reports/2026-10-15-memory-bodies.md),
+  [deferred](./deferred/2026-10-16_memory-bodies-deferred.md). The
+  contract: [spec](./specs/2026-10-18-memory-contract-design.md),
+  [plan](./plans/2026-10-18-memory-contract.md),
+  [report](./reports/2026-10-18-memory-contract.md). The evaluation:
+  [spec](./specs/2026-10-18-memory-evaluation-design.md),
+  [plan](./plans/2026-10-18-memory-evaluation.md),
+  [report](./reports/2026-10-18-memory-evaluation.md),
+  [first run](./reports/2026-10-31-first-evaluation.md). The roadmap
+  sweep: [spec](./specs/2026-10-19-roadmap-sweep-design.md),
+  [plan](./plans/2026-10-19-roadmap-sweep.md),
+  [report](./reports/2026-10-19-roadmap-sweep.md),
+  [code review](./reports/2026-10-19-code-review.md). Recording:
+  [spec](./specs/2026-10-20-recording-design.md),
+  [plan](./plans/2026-10-20-recording.md),
+  [report](./reports/2026-10-20-recording.md). The engine:
+  [spec](./specs/2026-10-31-memory-engine-design.md),
+  [plan](./plans/2026-10-31-memory-engine.md),
+  [report](./reports/2026-10-31-memory-engine.md). Delivery:
+  [spec](./specs/2026-11-01-delivery-design.md),
+  [plan](./plans/2026-11-01-delivery.md),
+  [report](./reports/2026-11-01-delivery.md),
+  [Codex live probe](./reports/2026-11-29_codex-probe.md). Merged in #22,
+  #24, #69, #72, #79, #98, #106 and #156, among others. One memory, her
+  own service, follows her into her chat, Claude Code, Codex and Pi, and
+  records their sessions. On the user's own sessions her engine took
+  strict accuracy from 7 to 43 of 125 questions, past lexical search's
+  27. Delivery to Hermes is built but unprobed, and Hermes and OpenClaw
+  were backlogged on 2026-11-29.
 
 ## Revisions
 
@@ -816,3 +802,15 @@ In order of completion.
   were backlogged, so the Memory phase closes on Codex's live probe
   alone. The registry of herdr agents was disqualified, as herdr's
   terminal interface has stagnated upstream, and left Candidates.
+- 2026-11-29: Dorothy's Memory moved to Done, its Codex live probe
+  passed, so Dorothy's Gateway is next; its rationale now names her
+  objective, and Cyclical Maintenance and Reach have their requisites.
+  Candidates gain measures of her coherence, nearest to Ahead, as the
+  Gateway would let any model be her; the persona's follow-ups; and the
+  probe's limits. None is ahead of the Gateway yet: its spec decides
+  whether the measures come first. Owed revisions were paid: Done gains
+  development evidence (#134, #136, #137), the persona (#147) and
+  validation through hk (#153). The repository configuration of agent
+  assets (#145, #146), already in Done, recorded no check of its first
+  pull request's Step 10 gate. The move to `xxdorothy` (#143) and the
+  smaller merges of 2026-11-13 changed no phase.

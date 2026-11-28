@@ -26,7 +26,7 @@ tags:
 
 On 2026-10-19 the user chose the harnesses Dorothy is provided for and
 tested against: Claude Code, Codex, OpenClaw and Hermes Agent (the
-[roadmap's Dorothy's Memory](../../roadmap.md#dorothys-memory) records it).
+[roadmap's Dorothy's Memory](../../roadmap.md#done) records it).
 No one harness hosts her. One definition of her, from `@dorothy/identity`,
 is given to each, and one memory service serves them all; the mechanisms
 are explained under
@@ -51,9 +51,9 @@ separates four things, because they differ in state even within one host:
 The states are built, designed, awaiting a live check and waiting on the
 user. "Built" means code and tests exist. Where the roadmap, a report and
 the code disagree, this page follows the most recent record that verifies
-the point and says so. The roadmap's Status for Dorothy's Memory, which
-this page agrees with, reads: Delivery Built and Probed Live for Codex;
-Claude Code was delivered earlier.
+the point and says so. Dorothy's Memory, in the roadmap's Done since
+2026-11-29, closed with delivery to Codex built and probed live; Claude
+Code was delivered earlier.
 
 In the host profiles, which are data in
 [`packages/memory/src/hosts/`](../../../packages/memory/src/hosts/),

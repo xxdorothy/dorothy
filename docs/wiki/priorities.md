@@ -29,11 +29,6 @@ gives its reasons, and its Revising section keeps this page in step.
 
 In the roadmap's order; the first is next.
 
-- [Dorothy's Memory](../roadmap.md#dorothys-memory): Store, Bodies,
-  Contract, Evaluation and Recording Built; the Backfill Recorded and
-  Reviewed; the First Run Done; the Engine's First Step Built and its Paid
-  Runs Done, keeping her engine; Delivery Built and Probed Live for
-  Codex; Hermes and OpenClaw Backlogged.
 - [Dorothy's Gateway](../roadmap.md#dorothys-gateway): Idea.
 - [Cyclical Maintenance (4a)](../roadmap.md#cyclical-maintenance-4a):
   Design Agreed, Pending Specification.
@@ -43,6 +38,8 @@ In the roadmap's order; the first is next.
 - [Reach](../roadmap.md#reach): Idea.
 - [Relations and Embeddings (5)](../roadmap.md#relations-and-embeddings-5):
   Conditional.
+
+Dorothy's Memory, the phase before, is in [Done](../roadmap.md#done).
 
 ## Candidates
 
@@ -59,6 +56,9 @@ Found but not scheduled, in the roadmap's order, which
 - The evaluation's later systems and checks.
 - The contract's later work.
 - Subagents' transcripts as conversations.
+- Measures of her coherence, nearest to Ahead.
+- Dorothy's persona's follow-ups.
+- The Codex live probe's limits.
 - Hermes Agent and OpenClaw, backlogged.
 - OpenClaw's reader.
 - The recording's remaining rough edges.
@@ -90,8 +90,8 @@ Found but not scheduled, in the roadmap's order, which
   findings ([triage](../reports/2026-11-03_wiki-follow-up.md#deferred-work)).
 - Dorothy's secrets out of the checkout.
 - A wiki skill, folded into the skill for keeping data by function.
-- Mise 2026.11.6's pruning of `node_modules`.
-- A flaky test in the commit hook.
+- The shared hk steps not yet adopted.
+- A flaky test, once in the commit hook.
 - Tests that fail in the agent's shell.
 - The build configuration's remaining limits.
 
