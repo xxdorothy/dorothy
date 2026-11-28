@@ -700,14 +700,15 @@ Which host receives what, and what has been run against it, is on
   holds, so rulesync is not needed yet.
 - **Cost**: Her Codex is a command, not plain `codex`; Hermes needs one
   install step; two hosts' writers are ours; recall lags a sweep.
-- **Standing**: current. Delivery is built for Codex and Hermes; the live
-  probes wait on the user's sign-ins and, for Codex, a week's reset;
-  OpenClaw's waits on its install
+- **Standing**: current. Delivery is built for Codex and Hermes. Codex's
+  live probe passed on 2026-11-29, Codex trusting hooks given as session
+  flags ([probe](../reports/2026-11-29_codex-probe.md)); Hermes and
+  OpenClaw were backlogged that day
   ([harnesses](./profiles/harnesses.md)).
 - **Sources**:
   [delivery spec](../specs/2026-11-01-delivery-design.md#decisions),
   [delivery report](../reports/2026-11-01-delivery.md#rulings),
-  [roadmap](../roadmap.md#dorothys-memory).
+  [roadmap](../roadmap.md#done).
 
 ### Pi hosts her through its own interface
 
