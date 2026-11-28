@@ -1156,7 +1156,7 @@ rest concern the agents that develop her.
 - **Standing**: current; the order is carried by the stewardship skill.
   The registry above would remove the names written into it.
 - **Sources**: [usage limits](../memory/usage-limits.md),
-  [stewardship skill](../../packages/skills/skills/agent-stewardship/SKILL.md).
+  [coordinating-agents](https://github.com/chewygumxx/agentic-library/blob/main/skills/coordinating-agents/SKILL.md).
 
 ### Procedures are skills, and recovery is armed before a limit
 
@@ -1180,7 +1180,10 @@ rest concern the agents that develop her.
 - **Cost**: A label is a claim, not proof; message provenance remains a
   roadmap candidate. A Claude Code change to its input breaks the
   self-compaction method.
-- **Standing**: current
+- **Standing**: current, amended 2026-11-29: the user's published
+  `coordinating-agents` replaced `agent-stewardship` as the normative
+  skill, with the Pi steward's guarded sender and interrupt upstreamed to
+  it
   ([orchestration](./topics/orchestration.md#how-her-developers-are-coordinated-today)).
 - **Sources**:
   [consolidation spec](../specs/2026-10-31-agentic-asset-consolidation-design.md#decisions),

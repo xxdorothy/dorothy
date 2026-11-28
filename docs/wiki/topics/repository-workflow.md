@@ -159,7 +159,8 @@ The assets are:
   in the tree, as one would switch `AGENTS.md` off for Claude Code
   (`agents.test.ts` checks).
 - **Skills** linked in `.agents/skills/` and `.claude/skills/`, which
-  nothing tracks. The repository's own four, `agent-stewardship`,
+  nothing tracks. `coordinating-agents`, the user's published skill, is
+  an exact development dependency. The repository's own three,
   `agent-pre-screening`, `development-evidence` and `worktrees`, are the
   `@dorothy/skills` package (`packages/skills/`), a development
   dependency. Every third-party skill is an entry in `package.json`'s

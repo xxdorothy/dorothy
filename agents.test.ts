@@ -72,12 +72,24 @@ const EXCLUDED = [
 
 // The repository's own skills, in `@dorothy/skills`, which the sync
 // links through node_modules and records as that package's.
-const OWN = [
-    "agent-pre-screening",
-    "agent-stewardship",
-    "development-evidence",
-    "worktrees",
-];
+const OWN = ["agent-pre-screening", "development-evidence", "worktrees"];
+
+// Skills published as packages and declared as exact devDependencies,
+// as the shared template declares its skills: package name to skill.
+const SKILL_PACKAGE = "@chewygumxx/skill-";
+const packaged = (): [string, string, string][] =>
+    Object.entries(
+        (JSON.parse(read(at("package.json"))).devDependencies ?? {}) as Record<
+            string,
+            string
+        >,
+    )
+        .filter(([name]) => name.startsWith(SKILL_PACKAGE))
+        .map(([name, version]) => [
+            name,
+            name.slice(SKILL_PACKAGE.length),
+            version,
+        ]);
 
 const LINKS = [".agents/skills", ".claude/skills"];
 
@@ -188,9 +200,21 @@ describe("the skills", () => {
 
     it("records exactly the declared skills and its own", () => {
         const names = declared().flatMap((entry) => entry.skills);
+        const published = packaged().map(([, skill]) => skill);
         expect(Object.keys(lock().skills).sort()).toEqual(
-            [...names, ...OWN].sort(),
+            [...names, ...OWN, ...published].sort(),
         );
+    });
+
+    it("records each packaged skill at its exact version", () => {
+        for (const [name, skill, version] of packaged()) {
+            expect(version).toMatch(/^\d+\.\d+\.\d+$/);
+            expect(lock().skills[skill]).toMatchObject({
+                source: name,
+                sourceType: "node_modules",
+                version,
+            });
+        }
     });
 
     it("records each declared skill at its commit", () => {

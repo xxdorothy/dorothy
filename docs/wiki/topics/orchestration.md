@@ -153,11 +153,13 @@ panes. Codex runs with full access, so that it never asks
 ([spec](../../specs/2026-11-02-orchestration-design.md#summary);
 [Codex full send](../../memory/codex-full-send.md)).
 
-The practice is written as a skill in this repository, as the rule that
-every agentic asset be declared here requires (see
-[repository workflow](./repository-workflow.md#agent-assets)). The
-[agent stewardship skill](../../../packages/skills/skills/agent-stewardship/SKILL.md)
-holds the rules and points to a reference for each client and topic:
+The practice is a skill declared here, as the rule that every agentic
+asset be declared here requires (see
+[repository workflow](./repository-workflow.md#agent-assets)). Since
+2026-11-29 it is the user's published
+[coordinating-agents][coordinating-agents], which
+replaced this repository's own `agent-stewardship`; it holds the rules
+and points to a reference for each client and topic:
 
 - compaction past 85% of the context, at a turn boundary;
 - routing a job by usage budget, first to Codex, then to a Claude
@@ -179,7 +181,7 @@ this page names none; the skill holds the current list. The user's
 preferences behind the rules are agent memory: [usage limits](../../memory/usage-limits.md),
 [Codex full send](../../memory/codex-full-send.md) and
 [self-compaction](../../memory/self-compaction.md). The
-[herdr reference](../../../packages/skills/skills/agent-stewardship/references/herdr.md)
+[herdr reference][herdr-reference]
 covers the panes and how a message is sent.
 
 ### The registry of herdr agents
@@ -204,3 +206,6 @@ where the roles are named.
 [harness]: ../../notes/2026-11-02_featherless-orchestrator.md
 [probe]: ../../notes/2026-11-02_featherless-orchestrator.md#the-orchestration-spec-and-a-feasibility-probe
 [prototype]: ../../reports/2026-11-15_orchestration-prototype.md
+
+[coordinating-agents]: https://github.com/chewygumxx/agentic-library/blob/main/skills/coordinating-agents/SKILL.md
+[herdr-reference]: https://github.com/chewygumxx/agentic-library/blob/main/skills/coordinating-agents/references/herdr.md

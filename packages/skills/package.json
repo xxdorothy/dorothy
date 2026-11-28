@@ -4,5 +4,8 @@
     "type": "module",
     "exports": {
         ".": "./src/index.ts"
+    },
+    "dependencies": {
+        "@chewygumxx/skill-coordinating-agents": "0.0.3"
     }
 }

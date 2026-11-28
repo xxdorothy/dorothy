@@ -1,6 +1,6 @@
 ---
 ctime: 2026-11-03
-mtime: 2026-11-14
+mtime: 2026-11-29
 spdx: GPL-3.0-only
 title: Packages
 description: >-
@@ -181,7 +181,7 @@ and `zod` for schemas.
 ## skills
 
 Built. The repository's own agent skills, `agent-pre-screening`,
-`agent-stewardship`, `development-evidence` and `worktrees`, each under
+`development-evidence` and `worktrees`, each under
 `skills/<name>/`. The root declares it as a development dependency, so the
 skills CLI's sync links its skills for every agent through `node_modules`
 on `bun install`, as it does a dependency's; agents reach them only that

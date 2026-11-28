@@ -451,7 +451,8 @@ Found but not scheduled, each with its source.
   2026-11-11.
 - Tests that fail in the agent's shell. On a pristine checkout, `bun test`
   run in a coding agent's session fails 48 tests (45 in
-  `scripts/agent-stewardship.test.ts`, two in `scripts/statusline.test.ts`
+  `scripts/agent-stewardship.test.ts`, since removed, two in
+  `scripts/statusline.test.ts`
   and one in `scripts/probe-pi-stewardship.test.ts`) that pass in the
   pre-commit hook and under `mise run check`. The cause is undiagnosed,
   except that the status line's test depends on the basename of

@@ -64,7 +64,7 @@ Render once per generator, so each batch goes to the other vendor.
 
 ## Dispatch
 
-One batch per reviewer, dispatched and waited on as `agent-stewardship`
+One batch per reviewer, dispatched and waited on as `coordinating-agents`
 says: a Codex reviewer by a brief file, a Claude subagent by its prompt,
 each on the budget the routing allows. A reviewer's instructions name
 its drafts file, the decisions file it writes, one JSON line per draft,

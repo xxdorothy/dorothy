@@ -4,7 +4,7 @@ description: The coordinating agent may compact itself through herdr past 85% co
 metadata:
   node_type: memory
   ctime: 2026-10-31
-  mtime: 2026-11-14
+  mtime: 2026-11-29
   spdx: GPL-3.0-only
   type: feedback
 ---
@@ -26,6 +26,6 @@ terminal does; the user would rather the agent manage its own context
 than wait to be told.
 
 **How to apply:** follow
-[agent-stewardship](../../packages/skills/skills/agent-stewardship/SKILL.md):
+[coordinating-agents](https://github.com/chewygumxx/agentic-library/blob/main/skills/coordinating-agents/SKILL.md):
 never mid-task with work in flight, and typed input reads as the user's
 own, so type into your own pane for this alone.
