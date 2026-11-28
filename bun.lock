@@ -20,6 +20,7 @@
         "@chewygumxx/prettier-config": "^1.0.1",
         "@chewygumxx/remark-preset": "^1.0.3",
         "@chewygumxx/shellcheck-config": "^1.0.1",
+        "@chewygumxx/skill-coordinating-agents": "0.0.3",
         "@chewygumxx/yamllint-config": "^1.0.1",
         "@commitlint/cli": "^21.2.2",
         "@dorothy/skills": "workspace:*",
@@ -100,6 +101,9 @@
     },
     "packages/skills": {
       "name": "@dorothy/skills",
+      "dependencies": {
+        "@chewygumxx/skill-coordinating-agents": "0.0.3",
+      },
     },
     "packages/tui": {
       "name": "@dorothy/tui",
@@ -226,6 +230,8 @@
     "@chewygumxx/remark-preset": ["@chewygumxx/remark-preset@1.0.3", "", { "dependencies": { "remark-frontmatter": "^5.0.0", "remark-gfm": "^4.0.1", "remark-lint-maximum-line-length": "^4.1.1", "remark-lint-no-undefined-references": "^5.0.2", "remark-preset-lint-consistent": "^6.0.1", "remark-preset-lint-recommended": "^7.0.1" }, "peerDependencies": { "remark-cli": "^12.0.1" } }, "sha512-DVM+17zzlQIFjYaQQcJXzOyPq/cFFTkX56sSsDBLgWulpdXgPqACiyt03x3zId2YqrY7E7Hqdv/D2+2CWW1s7w=="],
 
     "@chewygumxx/shellcheck-config": ["@chewygumxx/shellcheck-config@1.0.1", "", {}, "sha512-9DBtIedm5UTcv8vmgKv2wz9fcN3Fmk9Aw7w8FZc6SGwulld+/c7bGKX60n2XOAoGjIXEj6yQI5D0hPezzVn54w=="],
+
+    "@chewygumxx/skill-coordinating-agents": ["@chewygumxx/skill-coordinating-agents@0.0.3", "", {}, "sha512-eXo68/2JJkxoz9O/38EiDBO8xhimaFWbeMI7Wi2uqMDfHf+ApCo2fW40L2QnxUF7oc/xpyJdpLsFEP1LqPsbIw=="],
 
     "@chewygumxx/yamllint-config": ["@chewygumxx/yamllint-config@1.0.1", "", {}, "sha512-tzSARI7mA4+6H7UiIPLipgQ0K3LVmKKSwCzUt+mFFcqkcej6r1wGcNSTr5fBA8pTMt3oSQxpdDhlNjoHXalmsQ=="],
 

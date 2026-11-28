@@ -22,8 +22,10 @@ tags:
 
 `@dorothy/skills` holds the repository's own agent skills, each in
 `skills/<name>/` with its `SKILL.md`: `agent-pre-screening`,
-`agent-stewardship`, `development-evidence` and `worktrees`. They serve
-this repository alone.
+`development-evidence` and `worktrees`. They serve this repository alone.
+Coordinating agents is `coordinating-agents`, the user's published skill,
+declared at the root as `@chewygumxx/skill-coordinating-agents`; it
+replaced `agent-stewardship` on 2026-11-29.
 
 ## How agents reach them
 
@@ -39,9 +41,11 @@ a skill, run `mise run skills` (or `bun install`) and commit
 ## Entry points and imports
 
 One entry point, `"."` (`src/index.ts`): `sendPrompt` and
-`sendInterrupt`, the absolute paths of the stewardship skill's
+`sendInterrupt`, the absolute paths of `coordinating-agents`'
 `send-prompt.sh` and `send-interrupt.sh`, through which `cli`'s Pi
-stewardship runs them. It depends on nothing and does no I/O.
+stewardship runs them. It depends on
+`@chewygumxx/skill-coordinating-agents`, at an exact version, and does no
+I/O beyond resolving that package.
 
 ## Invariants
 
@@ -55,6 +59,6 @@ stewardship runs them. It depends on nothing and does no I/O.
 ## Tests
 
 `src/index.test.ts` checks that the exported scripts exist and are
-executable. The stewardship scripts' tests are
-`scripts/agent-stewardship.test.ts` at the root; `agents.test.ts` checks
-the links and the lock.
+executable. The scripts' own tests live with the skill, in
+`chewygumxx/agentic-library`; `agents.test.ts` checks the links and the
+lock.

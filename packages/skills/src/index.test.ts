@@ -12,10 +12,10 @@ import { describe, expect, it } from "bun:test";
 import { accessSync, constants, statSync } from "node:fs";
 import { sendInterrupt, sendPrompt } from "./index.js";
 
-const SCRIPTS = "/packages/skills/skills/agent-stewardship/scripts/";
+const SCRIPTS = "/@chewygumxx/skill-coordinating-agents/scripts/";
 
 describe("@dorothy/skills", () => {
-    it("names the stewardship scripts it ships", () => {
+    it("names coordinating-agents' scripts", () => {
         for (const [path, name] of [
             [sendPrompt, "send-prompt.sh"],
             [sendInterrupt, "send-interrupt.sh"],

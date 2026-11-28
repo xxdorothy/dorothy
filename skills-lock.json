@@ -5,13 +5,7 @@
       "source": "@dorothy/skills",
       "sourceType": "node_modules",
       "skillPath": "skills/agent-pre-screening/SKILL.md",
-      "computedHash": "02a6b2d6b5925a13d533c4135e82b45a4238cf868b132d0d13bef13ce8db5686"
-    },
-    "agent-stewardship": {
-      "source": "@dorothy/skills",
-      "sourceType": "node_modules",
-      "skillPath": "skills/agent-stewardship/SKILL.md",
-      "computedHash": "cacc29aacfcfbc6992d9764edb815279c06d089294b5fbe6dc9d67673820a66f"
+      "computedHash": "038f2bb64f1cbd6990be43ac993637f975b4cc5ef4c0703f7c8a64fdb772b1f0"
     },
     "brainstorming": {
       "source": "obra/superpowers",
@@ -44,6 +38,13 @@
       "skillPath": "skills/configuring-mise-tasks/SKILL.md",
       "computedHash": "b5508de0fdc1a029cc0fa9de8b842b74f33d16f48945b695225f9cf7aacd8e57",
       "via": "."
+    },
+    "coordinating-agents": {
+      "source": "@chewygumxx/skill-coordinating-agents",
+      "sourceType": "node_modules",
+      "skillPath": "SKILL.md",
+      "version": "0.0.3",
+      "computedHash": "4c364d0d44f91f0d3f8297645f436c387416b23dbd9a0a5a8fc6897fe2731dd6"
     },
     "development-evidence": {
       "source": "@dorothy/skills",

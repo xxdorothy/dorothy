@@ -274,7 +274,7 @@ describe("the live control boundary", () => {
         await Promise.all([
             mkdir(bin, { recursive: true, mode: 0o700 }),
             mkdir(runtime, { recursive: true, mode: 0o700 }),
-            mkdir(join(runtime, "dorothy-agents"), {
+            mkdir(join(runtime, "coordinating-agents"), {
                 recursive: true,
                 mode: 0o700,
             }),
@@ -326,7 +326,7 @@ describe("the live control boundary", () => {
                 })
             ).code,
         ).toBe(4);
-        const lock = join(runtime, "dorothy-agents", "w1_p1.lock");
+        const lock = join(runtime, "coordinating-agents", "w1_p1.lock");
         // The final sleep owns fd 9, so killing it releases the lock.
         const holder = Bun.spawn(
             ["sh", "-c", `exec 9>${oneLine(lock)}; flock 9; exec sleep 30`],
@@ -354,7 +354,7 @@ describe("the live control boundary", () => {
                 "..",
                 ".agents",
                 "skills",
-                "agent-stewardship",
+                "coordinating-agents",
                 "scripts",
                 "send-prompt.sh",
             );
