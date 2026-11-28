@@ -93,12 +93,19 @@ export const bookkeeping = [
         recipient: "fixture-peer",
         content: [{ type: "input_text", text: "Synthetic agent note." }],
     }),
+    line("response_item", {
+        type: "additional_tools",
+        id: "at_fixture",
+        role: "developer",
+        tools: [{ type: "function", name: "fixture_tool" }],
+    }),
     ...[
         "item_completed",
         "task_started",
         "task_complete",
         "thread_settings_applied",
         "token_count",
+        "turn_aborted",
     ].map((type) => line("event_msg", { type })),
 ];
 
