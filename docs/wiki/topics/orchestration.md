@@ -47,12 +47,12 @@ suspended on 2026-11-29, when the user ruled that Dorothy is not an
 orchestration agent but the coherence her models maintain
 ([decision](../decisions.md#dorothy-is-the-coherence-her-models-maintain)).
 
-- The roadmap has no ordered phase for it as of 2026-11-03: no
+- The roadmap has no phase for it, as of 2026-11-29: no
   "Orchestration" heading stands in [Ahead](../../roadmap.md#ahead). The
-  spec's own Documentation section says its work would add one ahead of
-  Dorothy's Gateway
+  spec's own Documentation section asked for one ahead of Dorothy's
+  Gateway
   ([spec](../../specs/2026-11-02-orchestration-design.md#documentation));
-  the roadmap does not yet say so, and only the roadmap orders work.
+  the objective ruled that day leaves it unscheduled.
 - There is no `orchestra` package in `packages/`; the nine packages are
   listed in [packages](../profiles/packages.md). No plan for it exists in
   the records. A prototype of Part A, up to the engine and short of the
