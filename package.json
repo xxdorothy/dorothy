@@ -50,7 +50,7 @@
         "@dorothy/skills": "workspace:*",
         "@types/bun": "^1.4.3",
         "commitizen": "^4.3.2",
-        "markdownlint-cli2": "^0.23.3",
+        "markdownlint-cli2": "^0.24.2",
         "prettier": "^3.9.10",
         "remark-cli": "^12.0.1",
         "skills": "^1.7.5",
