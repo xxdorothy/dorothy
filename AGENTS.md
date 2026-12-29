@@ -33,13 +33,17 @@ runs her from source; there is no build.
 
 ## Commands
 
-- `bun run check`: everything CI runs. `mise run test`: the tests alone.
-  `mise tasks ls`: the rest. `lint` and `format` run hk over the changed
-  files; `--staged`, `--all` or `--step <name>` narrow or widen them.
-  Pre-commit lints the staged files alone; the tests run in CI.
-- CI runs `bun run check` on every pull request and push to `main`, so it
-  is not a step to run before pushing: push, watch the run with
-  `gh run watch`, and fix what it reports. Locally, run only the narrowest
+- `bun run check`: what CI's `check` job runs. `mise run test`: the
+  tests alone. `mise tasks ls`: the rest. `lint` and `format` run hk over
+  the changed files; `--staged`, `--all` or `--step <name>` narrow or
+  widen them. Pre-commit lints the staged files alone; the tests run in
+  CI.
+- CI runs `bun run check` on every pull request and push to `main`, and
+  the standard workflow's `lint-format`, which lints again with
+  `chewygumxx/.github`'s own actions, at their own pins; no local task
+  runs that job, so its log shows what it found. Neither is a step to run
+  before pushing: push, watch the run with `gh run watch`, and fix what
+  it reports. Locally, run only the narrowest
   task, to iterate on a change or reproduce a failure; `mise run act` runs
   CI in Docker, to change CI itself.
 - `bun run dev -- --help`: the CLI from source, and its commands.
